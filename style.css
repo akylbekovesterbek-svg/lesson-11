@@ -1,0 +1,45 @@
+.content{
+    width: 400px;
+   
+    background-color: blue;
+    color:darkorange;
+    box-shadow: 0 4px 10px rgb(205, 24, 24) ;
+    border-radius:20px ;
+    margin:100px ;
+}
+
+button{
+    background-color: brown;
+padding: 10px 20px;
+width: 40px;
+height: 40px;
+border-radius: 40px ;
+color: aliceblue;
+cursor:pointer ;
+border: none;
+
+}
+.counter{
+    display: flex;
+    justify-content: space-evenly;
+}
+#count{
+    font-size: 26px;
+    font-weight: 900;
+}
+#container {
+            width: 600px;
+            height: 600px;
+            border: 2px solid red;
+            position: relative;
+            overflow: hidden;
+            background-color: white;
+        }
+        #item {
+            width: 80px;
+            height: 80px;
+            background-color: blue;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
